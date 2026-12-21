@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Next Gen Path Finder | Visa Consultancy, Kamoke</title>
+<meta name="description" content="Next Gen Path Finder, Next GenTech and The Spirit School, Kamoke. Visa consultancy guidance by Rao Muhammad Tahsean. WhatsApp +92 321 8090222.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.cdnfonts.com/css/jameel-noori-nastaleeq" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--navy:#071a2e;--navy2:#0b2a47;--gold:#c9a227;--gold2:#e8c766;--cream:#faf6ec;--ink:#16222e;--mut:#5a6a78;--green:#0e7a4f}
+body{font-family:Inter,sans-serif;color:var(--ink);background:#fff;line-height:1.65}
+h1,h2,h3{font-family:'Playfair Display',serif;line-height:1.15}
+.urdu{font-family:'Jameel Noori Nastaleeq',serif;direction:rtl}
+.wrap{max-width:1180px;margin:auto;padding:0 22px}
+.topbar{background:var(--navy);color:#dbe6f2;font-size:13px;padding:8px 0}
+.topbar .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.topbar b{color:var(--gold2)}
+header{position:sticky;top:0;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid #e8e2d2;z-index:50}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:16px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--navy)}
+.mark{width:52px;height:52px;border-radius:14px;background:linear-gradient(145deg,var(--navy),var(--green));color:#fff;display:grid;place-items:center;font-family:'Playfair Display',serif;font-weight:800;font-size:20px;border:2px solid var(--gold)}
+.logo strong{font-family:'Playfair Display',serif;font-size:21px;display:block;line-height:1.1}
+.logo span{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.links{display:flex;gap:26px;font-weight:600;font-size:14px}
+.links a{color:var(--ink);text-decoration:none}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--gold),var(--gold2));color:var(--navy);font-weight:800;padding:13px 24px;border-radius:999px;text-decoration:none;box-shadow:0 10px 24px rgba(201,162,39,.35)}
+.btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.6);box-shadow:none}
+.hero{background:radial-gradient(900px 500px at 85% -10%,#14532d 0,transparent 55%),linear-gradient(140deg,var(--navy) 55%,var(--navy2));color:#fff;padding:84px 0 76px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;inset:auto -120px -220px auto;width:520px;height:520px;border:1px solid rgba(201,162,39,.35);border-radius:50%;box-shadow:0 0 0 60px rgba(201,162,39,.05),0 0 0 130px rgba(201,162,39,.04)}
+.eyebrow{color:var(--gold2);letter-spacing:.22em;text-transform:uppercase;font-size:12px;font-weight:800}
+.hero h1{font-size:clamp(38px,6vw,66px);margin:16px 0;max-width:760px}
+.hero h1 em{color:var(--gold2)}
+.hero p{max-width:640px;color:#d7e3ef;font-size:18px}
+.hero .urdu{font-size:24px;color:#fff;margin-top:18px;text-align:left;direction:rtl;max-width:640px}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px;position:relative;z-index:2}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:52px;position:relative;z-index:2}
+.stat{border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);border-radius:16px;padding:20px}
+.stat b{font-family:'Playfair Display',serif;font-size:24px;color:var(--gold2);display:block}
+.stat span{font-size:13px;color:#c9d8e6}
+section{padding:76px 0}
+.sec-head{max-width:720px;margin-bottom:42px}
+.sec-head h2{font-size:clamp(30px,4.4vw,44px);color:var(--navy);margin:10px 0}
+.sec-head p{color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border:1px solid #ece5d3;border-radius:20px;padding:30px;box-shadow:0 14px 34px rgba(7,26,46,.07);transition:.25s}
+.card:hover{transform:translateY(-5px);box-shadow:0 22px 44px rgba(7,26,46,.12)}
+.ico{width:56px;height:56px;border-radius:16px;background:var(--cream);border:1px solid #eadfbc;display:grid;place-items:center;font-size:26px;margin-bottom:18px}
+.card h3{font-size:23px;color:var(--navy);margin-bottom:10px}
+.card p{color:var(--mut);font-size:15px}
+.brands{background:var(--cream)}
+.brand{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#fff;border:none}
+.brand h3{color:#fff}.brand p{color:#cfdeec}
+.brand .tag{color:var(--gold2);font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:800}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}
+.step{padding:26px;border-radius:18px;background:#f7fafc;border:1px solid #e3ebf2}
+.step:before{counter-increment:s;content:counter(s,decimal-leading-zero);font-family:'Playfair Display',serif;font-size:34px;color:var(--gold);font-weight:800}
+.step h3{font-size:19px;margin:8px 0;color:var(--navy)}
+.step p{color:var(--mut);font-size:14px}
+.founder{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.founder-card{background:linear-gradient(150deg,var(--green),var(--navy));color:#fff;border-radius:24px;padding:40px}
+.founder-card .urdu{font-size:26px;line-height:2}
+.founder-card b{color:var(--gold2)}
+.checks{list-style:none;margin-top:18px}
+.checks li{padding:10px 0 10px 34px;position:relative;border-bottom:1px dashed #e6ddc6}
+.checks li:before{content:"✓";position:absolute;left:0;top:8px;width:23px;height:23px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-weight:800;font-size:13px}
+.contact{background:var(--navy);color:#fff}
+.contact h2{color:#fff}
+.contact-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.contact p{color:#cfdeec}
+.info{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:20px;padding:30px}
+.info div{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.info div:last-child{border:none}
+.info span{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold2);font-weight:800}
+footer{background:#04101e;color:#a9bccd;padding:44px 0 30px;font-size:14px}
+.foot{display:flex;justify-content:space-between;gap:26px;flex-wrap:wrap}
+footer .logo{color:#fff}
+.wa{position:fixed;right:18px;bottom:18px;background:#25d366;color:#fff;font-weight:800;padding:14px 20px;border-radius:999px;text-decoration:none;box-shadow:0 14px 30px rgba(0,0,0,.25);z-index:60}
+@media(max-width:860px){.links{display:none}.grid,.steps,.stats{grid-template-columns:1fr}.founder,.contact-grid{grid-template-columns:1fr}.hero{padding:56px 0}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>Kamoke, Punjab</span><span>Visa consultancy timing: <b>2:00 PM to 8:00 PM</b></span><span>WhatsApp <b>+92 321 8090222</b></span></div></div>
+<header><div class="wrap nav">
+<a class="logo" href="#"><span class="mark">NG</span><span><strong>Next Gen Path Finder</strong><span>Next GenTech · The Spirit School</span></span></a>
+<nav class="links"><a href="#services">Services</a><a href="#brands">Our Brands</a><a href="#process">Process</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="https://wa.me/923218090222">WhatsApp Us</a>
+</div></header>
+
+<section class="hero"><div class="wrap">
+<div class="eyebrow">Visa Consultancy · Kamoke</div>
+<h1>Your path abroad, guided with <em>honesty and care.</em></h1>
+<p>Next Gen Path Finder helps students and families understand their visa options clearly, prepare the right documents, and apply with confidence, step by step.</p>
+<p class="urdu">ویزہ کنسلٹنسی کی معلومات کے لیے اپنا نام اور شہر ضرور بتائیں۔</p>
+<div class="cta"><a class="btn" href="https://wa.me/923218090222">Start on WhatsApp</a><a class="btn ghost" href="#services">Explore Services</a></div>
+<div class="stats">
+<div class="stat"><b>3 Brands</b><span>Next GenTech, Next Gen Path Finder &amp; The Spirit School</span></div>
+<div class="stat"><b>2 PM to 8 PM</b><span>Visa consultancy information timing, daily</span></div>
+<div class="stat"><b>Kamoke</b><span>Serving students and families across Punjab</span></div>
+</div>
+</div></section>
+
+<section id="services"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">What We Do</div><h2>Guidance for every step of your journey</h2><p>Clear advice first, paperwork second. We explain your options in simple words before any application begins.</p></div>
+<div class="grid">
+<div class="card"><div class="ico">🎓</div><h3>Study Visa Guidance</h3><p>Course and country selection, admission guidance, and student visa file preparation with complete document checklists.</p></div>
+<div class="card"><div class="ico">🧳</div><h3>Visit Visa Guidance</h3><p>Visit and family visa guidance with honest eligibility assessment and properly prepared supporting documents.</p></div>
+<div class="card"><div class="ico">💼</div><h3>Work &amp; Career Pathways</h3><p>Understanding legal work routes abroad, required skills, language tests, and realistic timelines for your profile.</p></div>
+<div class="card"><div class="ico">📄</div><h3>Documentation Support</h3><p>Bank statements, sponsorship, affidavits and supporting evidence, reviewed carefully before submission.</p></div>
+<div class="card"><div class="ico">🗣️</div><h3>Interview Preparation</h3><p>Embassy interview practice and guidance so you answer with confidence and clarity.</p></div>
+<div class="card"><div class="ico">🧭</div><h3>Honest Counselling</h3><p>No false promises. If a route is not right for your profile, we tell you clearly and suggest a better path.</p></div>
+</div></div></section>
+
+<section class="brands" id="brands"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">One Family, Three Brands</div><h2>Education, technology and guidance under one roof</h2></div>
+<div class="grid">
+<div class="card brand"><div class="tag">Visa Consultancy</div><h3>Next Gen Path Finder</h3><p>Study, visit and work visa guidance for students and families, with honest counselling and complete file preparation.</p></div>
+<div class="card brand"><div class="tag">Technology</div><h3>Next GenTech</h3><p>Technology and digital skills for the next generation, helping young people build modern careers with confidence.</p></div>
+<div class="card brand"><div class="tag">Education</div><h3>The Spirit School</h3><p>Quality school education that builds strong foundations, character and ambition from the earliest years.</p></div>
+</div></div></section>
+
+<section id="process"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">How It Works</div><h2>Simple, clear, step by step</h2></div>
+<div class="steps">
+<div class="step"><h3>Message Us</h3><p>Send your name and city on WhatsApp so we know who you are and where you are from.</p></div>
+<div class="step"><h3>Profile Review</h3><p>We review your education, budget and goals, and explain the routes that truly fit your profile.</p></div>
+<div class="step"><h3>File Preparation</h3><p>Documents are prepared and checked carefully, with a clear checklist at every stage.</p></div>
+<div class="step"><h3>Apply &amp; Prepare</h3><p>Application submission guidance and interview preparation until your decision arrives.</p></div>
+</div></div></section>
+
+<section style="padding-top:0"><div class="wrap founder">
+<div>
+<div class="eyebrow">Meet Your Consultant</div>
+<h2 style="font-size:clamp(30px,4.4vw,42px);color:var(--navy);margin:10px 0">Rao Muhammad Tahsean</h2>
+<p style="color:var(--mut)">Leading Next GenTech, Next Gen Path Finder and The Spirit School in Kamoke, Rao Muhammad Tahsean believes every student and family deserves clear information before making a life changing decision.</p>
+<ul class="checks">
+<li>Honest eligibility assessment before any commitment</li>
+<li>Clear document checklists, no confusion</li>
+<li>Guidance in Urdu and English, in simple words</li>
+<li>Direct WhatsApp access, 2:00 PM to 8:00 PM</li>
+</ul>
+</div>
+<div class="founder-card">
+<p class="urdu">ویزہ کنسلٹنسی کی معلومات بذریعہ میسج یا کال پر حاصل کرنے کی ٹائمنگ دوپہر 02 بجے سے رات 08 بجے تک ہے۔ شکریہ</p>
+<p style="margin-top:16px">Regards,<br><b>Rao Muhammad Tahsean</b><br>Next GenTech, Next Gen Path Finder &amp; The Spirit School</p>
+</div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap contact-grid">
+<div>
+<div class="eyebrow">Get Started Today</div>
+<h2 style="font-size:clamp(30px,4.4vw,44px);margin:10px 0">Send your name and city. We will guide you from there.</h2>
+<p>Message us on WhatsApp between 2:00 PM and 8:00 PM for visa consultancy information. Tell us your name, your city, and the country you are interested in.</p>
+<div class="cta"><a class="btn" href="https://wa.me/923218090222">Chat on WhatsApp</a></div>
+</div>
+<div class="info">
+<div><span>WhatsApp</span>+92 321 8090222</div>
+<div><span>Consultant</span>Rao Muhammad Tahsean</div>
+<div><span>Location</span>Kamoke, Punjab, Pakistan</div>
+<div><span>Timing</span>2:00 PM to 8:00 PM</div>
+<div><span>Brands</span>Next GenTech · Next Gen Path Finder · The Spirit School</div>
+</div>
+</div></section>
+
+<footer><div class="wrap foot">
+<a class="logo" href="#"><span class="mark">NG</span><span><strong>Next Gen Path Finder</strong><span>Kamoke · Punjab</span></span></a>
+<div>Next GenTech · Next Gen Path Finder · The Spirit School<br>WhatsApp +92 321 8090222 · Timing 2:00 PM to 8:00 PM</div>
+<div>© 2026 Next Gen Path Finder. All rights reserved.</div>
+</div></footer>
+<a class="wa" href="https://wa.me/923218090222">WhatsApp</a>
+</body>
+</html>
