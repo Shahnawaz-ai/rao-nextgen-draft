@@ -1,176 +1,169 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Next Gen Path Finder | Visa Consultancy, Kamoke</title>
-<meta name="description" content="Next Gen Path Finder, Next GenTech and The Spirit School, Kamoke. Visa consultancy guidance by Rao Muhammad Tahsean. WhatsApp +92 321 8090222.">
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Next Gen Path Finder | Visa Consultancy Kamoke</title>
+<meta name="description" content="Next Gen Path Finder, Next GenTech and The Spirit School, Kamoke. Honest visa consultancy by Rao Muhammad Tahsean. WhatsApp +92 321 8090222, 2 PM to 8 PM.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700;1,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link href="https://fonts.cdnfonts.com/css/jameel-noori-nastaleeq" rel="stylesheet">
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-:root{--navy:#071a2e;--navy2:#0b2a47;--gold:#c9a227;--gold2:#e8c766;--cream:#faf6ec;--ink:#16222e;--mut:#5a6a78;--green:#0e7a4f}
-body{font-family:Inter,sans-serif;color:var(--ink);background:#fff;line-height:1.65}
-h1,h2,h3{font-family:'Playfair Display',serif;line-height:1.15}
-.urdu{font-family:'Jameel Noori Nastaleeq',serif;direction:rtl}
-.wrap{max-width:1180px;margin:auto;padding:0 22px}
-.topbar{background:var(--navy);color:#dbe6f2;font-size:13px;padding:8px 0}
-.topbar .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
-.topbar b{color:var(--gold2)}
-header{position:sticky;top:0;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid #e8e2d2;z-index:50}
-.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:16px}
-.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--navy)}
-.mark{width:52px;height:52px;border-radius:14px;background:linear-gradient(145deg,var(--navy),var(--green));color:#fff;display:grid;place-items:center;font-family:'Playfair Display',serif;font-weight:800;font-size:20px;border:2px solid var(--gold)}
-.logo strong{font-family:'Playfair Display',serif;font-size:21px;display:block;line-height:1.1;color:var(--navy)}
-footer .logo strong{color:#fff}
-.nav .btn{white-space:nowrap}
-.logo span{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:700}
-.links{display:flex;gap:26px;font-weight:600;font-size:14px}
-.links a{color:var(--ink);text-decoration:none}
-.btn{display:inline-block;background:linear-gradient(135deg,var(--gold),var(--gold2));color:var(--navy);font-weight:800;padding:13px 24px;border-radius:999px;text-decoration:none;box-shadow:0 10px 24px rgba(201,162,39,.35)}
-.btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.6);box-shadow:none}
-.hero{background:radial-gradient(900px 500px at 85% -10%,#14532d 0,transparent 55%),linear-gradient(140deg,var(--navy) 55%,var(--navy2));color:#fff;padding:84px 0 76px;position:relative;overflow:hidden}
-.hero:after{content:"";position:absolute;inset:auto -120px -220px auto;width:520px;height:520px;border:1px solid rgba(201,162,39,.35);border-radius:50%;box-shadow:0 0 0 60px rgba(201,162,39,.05),0 0 0 130px rgba(201,162,39,.04)}
-.eyebrow{color:var(--gold2);letter-spacing:.22em;text-transform:uppercase;font-size:12px;font-weight:800}
-.hero h1{font-size:clamp(38px,6vw,66px);margin:16px 0;max-width:760px}
-.hero h1 em{color:var(--gold2)}
-.hero p{max-width:640px;color:#d7e3ef;font-size:18px}
-.hero .urdu{font-size:24px;color:#fff;margin-top:18px;text-align:left;direction:rtl;max-width:640px}
-.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px;position:relative;z-index:2}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:52px;position:relative;z-index:2}
-.stat{border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);border-radius:16px;padding:20px}
-.stat b{font-family:'Playfair Display',serif;font-size:24px;color:var(--gold2);display:block}
-.stat span{font-size:13px;color:#c9d8e6}
-section{padding:76px 0}
-.sec-head{max-width:720px;margin-bottom:42px}
-.sec-head h2{font-size:clamp(30px,4.4vw,44px);color:var(--navy);margin:10px 0}
-.sec-head p{color:var(--mut)}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{background:#fff;border:1px solid #ece5d3;border-radius:20px;padding:30px;box-shadow:0 14px 34px rgba(7,26,46,.07);transition:.25s}
-.card:hover{transform:translateY(-5px);box-shadow:0 22px 44px rgba(7,26,46,.12)}
-.ico{width:56px;height:56px;border-radius:16px;background:var(--cream);border:1px solid #eadfbc;display:grid;place-items:center;font-size:26px;margin-bottom:18px}
-.card h3{font-size:23px;color:var(--navy);margin-bottom:10px}
-.card p{color:var(--mut);font-size:15px}
-.brands{background:var(--cream)}
-.brand{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#fff;border:none}
-.brand h3{color:#fff}.brand p{color:#cfdeec}
-.brand .tag{color:var(--gold2);font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:800}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}
-.step{padding:26px;border-radius:18px;background:#f7fafc;border:1px solid #e3ebf2}
-.step:before{counter-increment:s;content:counter(s,decimal-leading-zero);font-family:'Playfair Display',serif;font-size:34px;color:var(--gold);font-weight:800}
-.step h3{font-size:19px;margin:8px 0;color:var(--navy)}
-.step p{color:var(--mut);font-size:14px}
-.founder{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
-.founder-card{background:linear-gradient(150deg,var(--green),var(--navy));color:#fff;border-radius:24px;padding:40px}
-.founder-card .urdu{font-size:26px;line-height:2}
-.founder-card b{color:var(--gold2)}
-.checks{list-style:none;margin-top:18px}
-.checks li{padding:10px 0 10px 34px;position:relative;border-bottom:1px dashed #e6ddc6}
-.checks li:before{content:"✓";position:absolute;left:0;top:8px;width:23px;height:23px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-weight:800;font-size:13px}
-.contact{background:var(--navy);color:#fff}
-.contact h2{color:#fff}
-.contact-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
-.contact p{color:#cfdeec}
-.info{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:20px;padding:30px}
-.info div{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.12)}
-.info div:last-child{border:none}
-.info span{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold2);font-weight:800}
-footer{background:#04101e;color:#a9bccd;padding:44px 0 30px;font-size:14px}
-.foot{display:flex;justify-content:space-between;gap:26px;flex-wrap:wrap}
-footer .logo{color:#fff}
-.wa{position:fixed;right:18px;bottom:18px;background:#25d366;color:#fff;font-weight:800;padding:14px 20px;border-radius:999px;text-decoration:none;box-shadow:0 14px 30px rgba(0,0,0,.25);z-index:60}
-@media(max-width:860px){.links{display:none}.grid,.steps,.stats{grid-template-columns:1fr}.founder,.contact-grid{grid-template-columns:1fr}.hero{padding:56px 0}}
-</style>
-</head>
+*{margin:0;padding:0;box-sizing:border-box}:root{--navy:#071426;--navy2:#0d2650;--gold:#c9a227;--gold2:#eccf7d;--cream:#f8f3e8;--ink:#14213a;--mut:#5b6b84;--green:#128c4a}
+html{scroll-behavior:smooth}body{font-family:Inter,system-ui,sans-serif;color:var(--ink);overflow-x:hidden;background:#fff}
+h1,h2,h3{font-family:"Playfair Display",serif}.urdu{font-family:"Jameel Noori Nastaleeq",serif;direction:rtl;line-height:2}
+a{text-decoration:none;color:inherit}.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.topbar{background:#040c18;color:#cfe0f4;font-size:13px;padding:10px 0}.topbar .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.topbar b{color:var(--gold2)}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(14px);border-bottom:1px solid #eadfbe}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:14px}
+.logo{display:flex;align-items:center;gap:13px}.mark{width:56px;height:56px;border-radius:17px;background:linear-gradient(145deg,var(--navy),var(--navy2));color:var(--gold2);display:grid;place-items:center;font-family:"Playfair Display",serif;font-weight:900;font-size:23px;border:1px solid #d9c37a;box-shadow:0 14px 30px rgba(7,20,38,.28)}
+.logo strong{display:block;font-family:"Playfair Display",serif;font-size:20px;color:var(--navy);line-height:1.1}.logo small{font-size:10px;letter-spacing:.17em;text-transform:uppercase;color:#9a7b14;font-weight:800}
+.links{display:flex;gap:26px;font-weight:600;font-size:14px;color:#33415c}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:linear-gradient(135deg,#1ab45e,#0d7a3e);color:#fff;font-weight:800;padding:15px 26px;border-radius:999px;box-shadow:0 16px 34px rgba(18,140,74,.34);transition:.25s}.btn:hover{transform:translateY(-2px)}
+.btn.gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--navy);box-shadow:0 16px 34px rgba(201,162,39,.4)}
+.btn.ghost{background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.55);color:#fff;box-shadow:none}
+.hero{position:relative;color:#fff;padding:92px 0 0;overflow:hidden;background:radial-gradient(950px 540px at 88% -12%,rgba(201,162,39,.42),transparent 62%),radial-gradient(760px 520px at -12% 112%,rgba(18,140,74,.38),transparent 62%),linear-gradient(158deg,#040d1c,var(--navy) 46%,var(--navy2))}
+.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse at 50% 28%,#000 28%,transparent 76%);mask-image:radial-gradient(ellipse at 50% 28%,#000 28%,transparent 76%)}
+.hero .wrap{position:relative}.hero-grid{display:grid;grid-template-columns:1.22fr .78fr;gap:48px;align-items:center}
+.eyebrow{display:inline-flex;border:1px solid rgba(236,207,125,.6);color:var(--gold2);padding:9px 17px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;background:rgba(201,162,39,.1)}
+.hero h1{font-size:clamp(46px,7.4vw,86px);line-height:1.01;font-weight:900;margin:28px 0 10px}.hero h1 em{color:var(--gold2)}
+.hero .urdu{font-size:clamp(25px,3.5vw,37px);color:#f6e8bd;max-width:740px}
+.lead{font-size:18px;line-height:1.78;color:#c9d7ec;max-width:660px;margin:20px 0 34px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.founder{background:linear-gradient(165deg,rgba(255,255,255,.14),rgba(255,255,255,.04));border:1px solid rgba(236,207,125,.5);border-radius:30px;padding:38px;backdrop-filter:blur(12px);box-shadow:0 34px 76px rgba(0,0,0,.45)}
+.avatar{width:96px;height:96px;border-radius:50%;background:linear-gradient(145deg,var(--gold2),var(--gold));display:grid;place-items:center;font-family:"Playfair Display",serif;font-size:36px;font-weight:900;color:var(--navy);border:3px solid rgba(255,255,255,.75);margin-bottom:20px}
+.founder h3{font-size:31px;line-height:1.15}.founder p{color:#c9d7ec;line-height:1.72;margin:12px 0 18px;font-size:15px}
+.fact{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-top:1px solid rgba(255,255,255,.15);font-size:14px}.fact span{color:#a5b9d4}.fact b{text-align:right}
+.brands{margin-top:70px;border-top:1px solid rgba(255,255,255,.15);display:grid;grid-template-columns:repeat(3,1fr)}
+.brands div{padding:28px 10px;text-align:center;border-right:1px solid rgba(255,255,255,.12)}.brands div:last-child{border-right:0}
+.brands strong{font-family:"Playfair Display",serif;font-size:22px;display:block}.brands span{color:var(--gold2);font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:800}
+section{padding:100px 0}.sec-head{max-width:780px;margin:0 auto 56px;text-align:center}
+.sec-head .eyebrow{color:#8a6d12;border-color:#e3d29a;background:#fbf6e3}
+.sec-head h2{font-size:clamp(35px,5vw,56px);line-height:1.11;color:var(--navy);margin:22px 0 15px}.sec-head h2 em{color:var(--gold)}
+.sec-head p{color:var(--mut);line-height:1.82;font-size:17px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.card{background:#fff;border:1px solid #ece1c2;border-radius:28px;padding:38px 31px;box-shadow:0 20px 48px rgba(20,33,58,.08);transition:.3s;position:relative;overflow:hidden}
+.card:before{content:"";position:absolute;inset:0 0 auto;height:6px;background:linear-gradient(90deg,var(--gold),var(--gold2),var(--green))}
+.card:hover{transform:translateY(-8px);box-shadow:0 34px 66px rgba(20,33,58,.15)}
+.icon{width:66px;height:66px;border-radius:20px;background:linear-gradient(145deg,var(--navy),var(--navy2));display:grid;place-items:center;font-size:30px;margin-bottom:23px;box-shadow:0 16px 30px rgba(7,20,38,.26)}
+.card h3{font-size:26px;color:var(--navy);margin-bottom:12px}.card p{color:var(--mut);line-height:1.82;font-size:15px}
+.card ul{list-style:none;margin-top:19px;display:grid;gap:11px;font-size:14px;font-weight:600;color:#33415c}.card li:before{content:"✓ ";color:var(--green);font-weight:900}
+.dark{background:linear-gradient(158deg,#040d1c,var(--navy2));color:#fff;position:relative;overflow:hidden}
+.dark:before{content:"";position:absolute;width:680px;height:680px;border-radius:50%;background:radial-gradient(circle,rgba(201,162,39,.3),transparent 65%);top:-280px;right:-190px}
+.dark .sec-head h2{color:#fff}.dark .sec-head p{color:#bccde4}.dark .sec-head .eyebrow{color:var(--gold2);background:rgba(201,162,39,.1);border-color:rgba(236,207,125,.55)}
+.brand-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;position:relative}
+.bcard{border:1px solid rgba(236,207,125,.42);background:linear-gradient(170deg,rgba(255,255,255,.1),rgba(255,255,255,.03));border-radius:30px;padding:42px 33px;backdrop-filter:blur(8px)}
+.bcard .num{font-family:"Playfair Display",serif;font-size:56px;color:transparent;-webkit-text-stroke:1.5px var(--gold2);font-weight:900}
+.bcard h3{font-size:29px;margin:17px 0 13px}.bcard p{color:#bccde4;line-height:1.82;font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:23px}
+.step{text-align:center;padding:38px 23px;border-radius:28px;background:var(--cream);border:1px solid #ecdfb8}
+.step .n{width:74px;height:74px;margin:0 auto 21px;border-radius:50%;background:linear-gradient(145deg,var(--gold2),var(--gold));color:var(--navy);display:grid;place-items:center;font-family:"Playfair Display",serif;font-size:31px;font-weight:900;box-shadow:0 18px 34px rgba(201,162,39,.38)}
+.step h3{font-size:22px;color:var(--navy);margin-bottom:11px}.step p{color:var(--mut);line-height:1.76;font-size:14px}
+.why{display:grid;grid-template-columns:1fr 1fr;gap:58px;align-items:center}
+.why h2{font-size:clamp(35px,4.7vw,54px);color:var(--navy);line-height:1.13;margin:20px 0}.why h2 em{color:var(--gold)}
+.why p{color:var(--mut);line-height:1.86;font-size:16px}
+.checks{display:grid;gap:16px;margin-top:30px}
+.check{display:flex;gap:15px;background:#fff;border:1px solid #ece1c2;border-radius:19px;padding:19px 21px;box-shadow:0 13px 30px rgba(20,33,58,.06)}
+.tick{flex:0 0 35px;width:35px;height:35px;border-radius:50%;background:#e7f6ec;color:var(--green);display:grid;place-items:center;font-weight:900}
+.check b{display:block;color:var(--navy);margin-bottom:3px}.check span{color:var(--mut);font-size:14px;line-height:1.65}
+.panel{background:linear-gradient(158deg,var(--navy),var(--navy2));border-radius:34px;color:#fff;padding:48px;box-shadow:0 38px 80px rgba(7,20,38,.38);position:relative;overflow:hidden}
+.panel:before{content:"";position:absolute;width:440px;height:440px;border-radius:50%;background:radial-gradient(circle,rgba(201,162,39,.36),transparent 65%);bottom:-240px;left:-150px}
+.panel>*{position:relative}.panel h3{font-size:33px}.panel .urdu{font-size:27px;color:#f6e8bd;margin:15px 0}.panel p{color:#bccde4;line-height:1.82}
+.info{margin-top:27px}.info div{display:flex;justify-content:space-between;gap:14px;padding:16px 0;border-top:1px solid rgba(255,255,255,.16);font-size:15px}.info span{color:#a5b9d4}.info b{text-align:right}
+.cta-band{background:radial-gradient(760px 400px at 50% -22%,rgba(201,162,39,.48),transparent 66%),linear-gradient(150deg,#040d1c,var(--navy2));color:#fff;text-align:center;padding:100px 0}
+.cta-band h2{font-size:clamp(37px,5.5vw,62px);line-height:1.11;max-width:840px;margin:0 auto 17px}.cta-band h2 em{color:var(--gold2)}
+.cta-band p{color:#bccde4;line-height:1.82;max-width:650px;margin:0 auto 36px;font-size:17px}
+footer{background:#030a16;color:#95a9c4;padding:68px 0 36px}.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:46px}
+footer strong{color:#fff;font-family:"Playfair Display",serif;font-size:23px}footer p,footer li{font-size:14px;line-height:1.86}
+footer ul{list-style:none;display:grid;gap:9px}footer h4{color:var(--gold2);font-size:12px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:17px}
+.copy{border-top:1px solid rgba(255,255,255,.1);margin-top:46px;padding-top:25px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:13px}
+.float-wa{position:fixed;right:20px;bottom:20px;z-index:60;width:64px;height:64px;border-radius:50%;background:linear-gradient(145deg,#1fbf63,#0d7a3e);display:grid;place-items:center;font-size:31px;box-shadow:0 20px 40px rgba(13,122,62,.48);animation:pulse 2.2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(31,191,99,.45)}70%{box-shadow:0 0 0 19px rgba(31,191,99,0)}100%{box-shadow:0 0 0 0 rgba(31,191,99,0)}}
+.reveal{opacity:0;transform:translateY(36px);transition:opacity .85s ease,transform .85s ease}.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){.links{display:none}.hero-grid,.why{grid-template-columns:1fr}.cards,.brand-cards{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.brands{grid-template-columns:1fr}.brands div{border-right:0;border-bottom:1px solid rgba(255,255,255,.12)}.foot{grid-template-columns:1fr}section{padding:72px 0}.hero{padding-top:60px}.panel{padding:36px 27px}.topbar .wrap{justify-content:center;text-align:center}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}.cta .btn{width:100%}.logo strong{font-size:17px}.nav .btn{padding:12px 17px}}
+</style></head>
 <body>
-<div class="topbar"><div class="wrap"><span>Kamoke, Punjab</span><span>Visa consultancy timing: <b>2:00 PM to 8:00 PM</b></span><span>WhatsApp <b>+92 321 8090222</b></span></div></div>
+<div class="topbar"><div class="wrap"><span>Kamoke, Punjab • Visa consultancy timing <b>2:00 PM to 8:00 PM</b></span><span>WhatsApp <b>+92 321 8090222</b></span></div></div>
 <header><div class="wrap nav">
-<a class="logo" href="#"><span class="mark">NG</span><span><strong>Next Gen Path Finder</strong><span>Next GenTech · The Spirit School</span></span></a>
+<a class="logo" href="#"><span class="mark">NG</span><span><strong>Next Gen Path Finder</strong><small>Next GenTech • The Spirit School</small></span></a>
 <nav class="links"><a href="#services">Services</a><a href="#brands">Our Brands</a><a href="#process">Process</a><a href="#contact">Contact</a></nav>
-<a class="btn" href="https://wa.me/923218090222">WhatsApp Us</a>
-</div></header>
+<a class="btn" href="https://wa.me/923218090222">WhatsApp Us</a></div></header>
 
-<section class="hero"><div class="wrap">
-<div class="eyebrow">Visa Consultancy · Kamoke</div>
-<h1>Your path abroad, guided with <em>honesty and care.</em></h1>
-<p>Next Gen Path Finder helps students and families understand their visa options clearly, prepare the right documents, and apply with confidence, step by step.</p>
-<p class="urdu">ویزہ کنسلٹنسی کی معلومات کے لیے اپنا نام اور شہر ضرور بتائیں۔</p>
-<div class="cta"><a class="btn" href="https://wa.me/923218090222">Start on WhatsApp</a><a class="btn ghost" href="#services">Explore Services</a></div>
-<div class="stats">
-<div class="stat"><b>3 Brands</b><span>Next GenTech, Next Gen Path Finder &amp; The Spirit School</span></div>
-<div class="stat"><b>2 PM to 8 PM</b><span>Visa consultancy information timing, daily</span></div>
-<div class="stat"><b>Kamoke</b><span>Serving students and families across Punjab</span></div>
+<div class="hero"><div class="wrap">
+<div class="hero-grid"><div>
+<span class="eyebrow">Visa Consultancy • Kamoke</span>
+<h1>Your path abroad, <em>guided honestly.</em></h1>
+<p class="urdu">ویزہ کنسلٹنسی کی معلومات کے لیے اپنا نام اور شہر ضرور بتائیں</p>
+<p class="lead">Next Gen Path Finder helps students and families understand their real options, prepare strong documents, and apply with confidence. No false promises. Only clear guidance from Rao Muhammad Tahsean.</p>
+<div class="cta"><a class="btn gold" href="https://wa.me/923218090222?text=Assalamualaikum%2C%20mera%20naam%20___%20hai%20aur%20mera%20sheher%20___%20hai.%20Visa%20consultancy%20ki%20maloomat%20chahiye.">Start on WhatsApp</a><a class="btn ghost" href="#services">Explore Services</a></div>
 </div>
-</div></section>
+<div class="founder reveal"><div class="avatar">RT</div><h3>Rao Muhammad Tahsean</h3>
+<p>Founder and consultant behind Next GenTech, Next Gen Path Finder and The Spirit School. Personal guidance for every serious applicant.</p>
+<div class="fact"><span>Consultancy hours</span><b>2:00 PM to 8:00 PM</b></div>
+<div class="fact"><span>WhatsApp</span><b>+92 321 8090222</b></div>
+<div class="fact"><span>Location</span><b>Kamoke, Punjab</b></div>
+<div class="fact"><span>First step</span><b>Name + City</b></div></div></div>
+<div class="brands"><div><strong>Next GenTech</strong><span>Technology</span></div><div><strong>Next Gen Path Finder</strong><span>Visa Consultancy</span></div><div><strong>The Spirit School</strong><span>Education</span></div></div>
+</div></div>
 
 <section id="services"><div class="wrap">
-<div class="sec-head"><div class="eyebrow">What We Do</div><h2>Guidance for every step of your journey</h2><p>Clear advice first, paperwork second. We explain your options in simple words before any application begins.</p></div>
-<div class="grid">
-<div class="card"><div class="ico">🎓</div><h3>Study Visa Guidance</h3><p>Course and country selection, admission guidance, and student visa file preparation with complete document checklists.</p></div>
-<div class="card"><div class="ico">🧳</div><h3>Visit Visa Guidance</h3><p>Visit and family visa guidance with honest eligibility assessment and properly prepared supporting documents.</p></div>
-<div class="card"><div class="ico">💼</div><h3>Work &amp; Career Pathways</h3><p>Understanding legal work routes abroad, required skills, language tests, and realistic timelines for your profile.</p></div>
-<div class="card"><div class="ico">📄</div><h3>Documentation Support</h3><p>Bank statements, sponsorship, affidavits and supporting evidence, reviewed carefully before submission.</p></div>
-<div class="card"><div class="ico">🗣️</div><h3>Interview Preparation</h3><p>Embassy interview practice and guidance so you answer with confidence and clarity.</p></div>
-<div class="card"><div class="ico">🧭</div><h3>Honest Counselling</h3><p>No false promises. If a route is not right for your profile, we tell you clearly and suggest a better path.</p></div>
+<div class="sec-head reveal"><span class="eyebrow">What We Do</span><h2>Complete guidance, <em>from first question to final file</em></h2><p>Every case starts with understanding your profile. Then we plan the right route, prepare your documents properly, and keep you informed at every step.</p></div>
+<div class="cards">
+<article class="card reveal"><div class="icon">🎓</div><h3>Study Visa Guidance</h3><p>For students who want to study abroad with a clear plan, realistic options and a properly prepared application.</p><ul><li>Profile assessment</li><li>Course and route planning</li><li>Document checklist</li><li>Application preparation</li></ul></article>
+<article class="card reveal"><div class="icon">✈️</div><h3>Visit Visa Guidance</h3><p>For families and individuals planning a visit, with honest advice on eligibility, ties and supporting evidence.</p><ul><li>Eligibility review</li><li>Travel purpose planning</li><li>Financial documents</li><li>Form filling support</li></ul></article>
+<article class="card reveal"><div class="icon">💼</div><h3>Work Pathway Advice</h3><p>Understand legal work routes, required skills and documents before you spend money on the wrong path.</p><ul><li>Route comparison</li><li>Skill profile review</li><li>Document readiness</li><li>Realistic timelines</li></ul></article>
+<article class="card reveal"><div class="icon">🗂️</div><h3>Documentation Support</h3><p>Weak documents cause refusals. We help you organise, verify and present your file in the strongest way.</p><ul><li>Document verification</li><li>File organisation</li><li>Statement guidance</li><li>Missing document plan</li></ul></article>
+<article class="card reveal"><div class="icon">🎤</div><h3>Interview Preparation</h3><p>Face your interview with confidence. Practice common questions and learn how to answer clearly and honestly.</p><ul><li>Mock questions</li><li>Answer structuring</li><li>Confidence building</li><li>Common mistake review</li></ul></article>
+<article class="card reveal"><div class="icon">🤝</div><h3>Honest Counselling</h3><p>If your profile is not ready, we will tell you clearly and guide you on what to improve first.</p><ul><li>No false guarantees</li><li>Clear cost discussion</li><li>Step by step plan</li><li>Personal attention</li></ul></article>
 </div></div></section>
 
-<section class="brands" id="brands"><div class="wrap">
-<div class="sec-head"><div class="eyebrow">One Family, Three Brands</div><h2>Education, technology and guidance under one roof</h2></div>
-<div class="grid">
-<div class="card brand"><div class="tag">Visa Consultancy</div><h3>Next Gen Path Finder</h3><p>Study, visit and work visa guidance for students and families, with honest counselling and complete file preparation.</p></div>
-<div class="card brand"><div class="tag">Technology</div><h3>Next GenTech</h3><p>Technology and digital skills for the next generation, helping young people build modern careers with confidence.</p></div>
-<div class="card brand"><div class="tag">Education</div><h3>The Spirit School</h3><p>Quality school education that builds strong foundations, character and ambition from the earliest years.</p></div>
+<section class="dark" id="brands"><div class="wrap">
+<div class="sec-head reveal"><span class="eyebrow">One Vision, Three Brands</span><h2>Education, technology <em>and your future abroad</em></h2><p>Three connected brands working under one leadership, built to serve students and families in Kamoke and beyond.</p></div>
+<div class="brand-cards">
+<article class="bcard reveal"><div class="num">01</div><h3>Next GenTech</h3><p>Technology and digital skills for the next generation, helping young people build practical abilities for modern careers.</p></article>
+<article class="bcard reveal"><div class="num">02</div><h3>Next Gen Path Finder</h3><p>Visa consultancy with honest counselling, strong documentation and personal guidance by Rao Muhammad Tahsean.</p></article>
+<article class="bcard reveal"><div class="num">03</div><h3>The Spirit School</h3><p>Quality education with character, confidence and a strong academic foundation for every child.</p></article>
 </div></div></section>
 
 <section id="process"><div class="wrap">
-<div class="sec-head"><div class="eyebrow">How It Works</div><h2>Simple, clear, step by step</h2></div>
+<div class="sec-head reveal"><span class="eyebrow">Simple Process</span><h2>Start in <em>four easy steps</em></h2><p>No confusion, no pressure. Send your name and city on WhatsApp between 2 PM and 8 PM, and your guidance begins.</p></div>
 <div class="steps">
-<div class="step"><h3>Message Us</h3><p>Send your name and city on WhatsApp so we know who you are and where you are from.</p></div>
-<div class="step"><h3>Profile Review</h3><p>We review your education, budget and goals, and explain the routes that truly fit your profile.</p></div>
-<div class="step"><h3>File Preparation</h3><p>Documents are prepared and checked carefully, with a clear checklist at every stage.</p></div>
-<div class="step"><h3>Apply &amp; Prepare</h3><p>Application submission guidance and interview preparation until your decision arrives.</p></div>
+<div class="step reveal"><div class="n">1</div><h3>Message Us</h3><p>Send your name and city on WhatsApp so we know who you are and where you are from.</p></div>
+<div class="step reveal"><div class="n">2</div><h3>Profile Review</h3><p>We review your education, experience, budget and goal to find your realistic options.</p></div>
+<div class="step reveal"><div class="n">3</div><h3>Document Plan</h3><p>You receive a clear checklist and prepare every document properly, step by step.</p></div>
+<div class="step reveal"><div class="n">4</div><h3>Apply With Confidence</h3><p>Your file is prepared carefully and submitted with complete guidance until the decision.</p></div>
 </div></div></section>
 
-<section style="padding-top:0"><div class="wrap founder">
-<div>
-<div class="eyebrow">Meet Your Consultant</div>
-<h2 style="font-size:clamp(30px,4.4vw,42px);color:var(--navy);margin:10px 0">Rao Muhammad Tahsean</h2>
-<p style="color:var(--mut)">Leading Next GenTech, Next Gen Path Finder and The Spirit School in Kamoke, Rao Muhammad Tahsean believes every student and family deserves clear information before making a life changing decision.</p>
-<ul class="checks">
-<li>Honest eligibility assessment before any commitment</li>
-<li>Clear document checklists, no confusion</li>
-<li>Guidance in Urdu and English, in simple words</li>
-<li>Direct WhatsApp access, 2:00 PM to 8:00 PM</li>
-</ul>
-</div>
-<div class="founder-card">
+<section style="background:var(--cream)" id="contact"><div class="wrap why">
+<div class="reveal"><span class="eyebrow" style="color:#8a6d12;border-color:#e3d29a;background:#fbf6e3">Why Families Trust Us</span>
+<h2>Guidance you can <em>understand and trust</em></h2>
+<p>Visa decisions change lives. That is why every applicant deserves honest advice, clear communication and a file prepared with care, not shortcuts.</p>
+<div class="checks">
+<div class="check"><span class="tick">✓</span><div><b>Honest assessment first</b><span>Your real chances are discussed before any commitment.</span></div></div>
+<div class="check"><span class="tick">✓</span><div><b>Personal guidance</b><span>Rao Muhammad Tahsean personally guides serious applicants.</span></div></div>
+<div class="check"><span class="tick">✓</span><div><b>Clear timings</b><span>Visa consultancy information daily from 2:00 PM to 8:00 PM.</span></div></div>
+</div></div>
+<div class="panel reveal"><h3>Begin your journey today</h3>
 <p class="urdu">ویزہ کنسلٹنسی کی معلومات بذریعہ میسج یا کال پر حاصل کرنے کی ٹائمنگ دوپہر 02 بجے سے رات 08 بجے تک ہے۔ شکریہ</p>
-<p style="margin-top:16px">Regards,<br><b>Rao Muhammad Tahsean</b><br>Next GenTech, Next Gen Path Finder &amp; The Spirit School</p>
-</div>
-</div></section>
-
-<section class="contact" id="contact"><div class="wrap contact-grid">
-<div>
-<div class="eyebrow">Get Started Today</div>
-<h2 style="font-size:clamp(30px,4.4vw,44px);margin:10px 0">Send your name and city. We will guide you from there.</h2>
-<p>Message us on WhatsApp between 2:00 PM and 8:00 PM for visa consultancy information. Tell us your name, your city, and the country you are interested in.</p>
-<div class="cta"><a class="btn" href="https://wa.me/923218090222">Chat on WhatsApp</a></div>
-</div>
+<p>Send your name and city on WhatsApp. Our team will reply during consultancy hours and guide you on the next step.</p>
 <div class="info">
-<div><span>WhatsApp</span>+92 321 8090222</div>
-<div><span>Consultant</span>Rao Muhammad Tahsean</div>
-<div><span>Location</span>Kamoke, Punjab, Pakistan</div>
-<div><span>Timing</span>2:00 PM to 8:00 PM</div>
-<div><span>Brands</span>Next GenTech · Next Gen Path Finder · The Spirit School</div>
-</div>
+<div><span>Consultant</span><b>Rao Muhammad Tahsean</b></div>
+<div><span>WhatsApp</span><b>+92 321 8090222</b></div>
+<div><span>Timing</span><b>2:00 PM to 8:00 PM</b></div>
+<div><span>Location</span><b>Kamoke, Punjab</b></div></div>
+<p style="margin-top:30px"><a class="btn gold" href="https://wa.me/923218090222?text=Assalamualaikum%2C%20mera%20naam%20___%20hai%20aur%20mera%20sheher%20___%20hai.%20Visa%20consultancy%20ki%20maloomat%20chahiye.">Chat on WhatsApp</a></p>
+</div></div></section>
+
+<section class="cta-band"><div class="wrap reveal">
+<h2>Your future will not wait. <em>Neither should you.</em></h2>
+<p>Message your name and city today between 2 PM and 8 PM and get honest guidance for your study, visit or work pathway.</p>
+<a class="btn gold" href="https://wa.me/923218090222">WhatsApp +92 321 8090222</a>
 </div></section>
 
-<footer><div class="wrap foot">
-<a class="logo" href="#"><span class="mark">NG</span><span><strong>Next Gen Path Finder</strong><span>Kamoke · Punjab</span></span></a>
-<div>Next GenTech · Next Gen Path Finder · The Spirit School<br>WhatsApp +92 321 8090222 · Timing 2:00 PM to 8:00 PM</div>
-<div>© 2026 Next Gen Path Finder. All rights reserved.</div>
+<footer><div class="wrap"><div class="foot">
+<div><strong>Next Gen Path Finder</strong><p style="margin-top:15px">Next GenTech, Next Gen Path Finder and The Spirit School. Honest visa consultancy and education services in Kamoke, Punjab, led by Rao Muhammad Tahsean.</p></div>
+<div><h4>Services</h4><ul><li>Study Visa Guidance</li><li>Visit Visa Guidance</li><li>Work Pathway Advice</li><li>Documentation Support</li><li>Interview Preparation</li></ul></div>
+<div><h4>Contact</h4><ul><li>WhatsApp: +92 321 8090222</li><li>Timing: 2:00 PM to 8:00 PM</li><li>Kamoke, Punjab</li><li>First step: Name + City</li></ul></div>
+</div><div class="copy"><span>© 2026 Next Gen Path Finder. All rights reserved.</span><span>Next GenTech • Next Gen Path Finder • The Spirit School</span></div>
 </div></footer>
-<a class="wa" href="https://wa.me/923218090222">WhatsApp</a>
-</body>
-</html>
+<a class="float-wa" href="https://wa.me/923218090222" aria-label="WhatsApp">💬</a>
+<script>const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.1});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));</script>
+</body></html>
